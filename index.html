@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NeoVision — Televisores de alta gama</title>
+  <meta name="description" content="NeoVision — Venta de televisores inteligentes, 4K, OLED y QLED. Envíos a todo México."/>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#7c3aed;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.04);
+      --radius:12px;
+      --max-width:1200px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#071428 0%, #061526 50%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.4;
+    }
+    .container{max-width:var(--max-width);margin:28px auto;padding:0 20px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;color:#04293a}
+    .brand h1{font-size:18px;margin:0}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-size:14px}
+    .cta{background:var(--accent);color:#04293a;padding:10px 14px;border-radius:10px;font-weight:600;text-decoration:none}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin:22px 0}
+    .hero-left h2{font-size:40px;margin:0 0 10px}
+    .hero-left p{color:var(--muted);margin:0 0 20px}
+    .hero-actions{display:flex;gap:12px}
+    .search{display:flex;gap:8px;background:var(--card);padding:10px;border-radius:12px;align-items:center}
+    .search input{background:transparent;border:0;color:inherit;outline:none;width:320px}
+    .filters{display:flex;gap:8px;flex-wrap:wrap}
+    .chip{background:var(--glass);padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    /* Sidebar promo */
+    .promo{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:16px;border:1px solid rgba(255,255,255,0.04)}
+    .promo h3{margin:0 0 8px}
+    .promo small{color:var(--muted)}
+
+    /* Product Grid */
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:14px;border-radius:14px;border:1px solid rgba(255,255,255,0.03);display:flex;flex-direction:column}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:10px}
+    .card h4{margin:12px 0 6px;font-size:16px}
+    .price-row{display:flex;justify-content:space-between;align-items:center}
+    .price{font-weight:700}
+    .old{color:var(--muted);text-decoration:line-through;font-size:13px}
+    .btn{background:var(--accent);color:#04293a;padding:8px 12px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    /* Footer */
+    footer{margin:32px 0;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:1000px){
+      .hero{grid-template-columns:1fr}
+      .products{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:640px){
+      .products{grid-template-columns:1fr}
+      .search input{width:140px}
+      nav{display:none}
+    }
+
+    /* Accessibility focus */
+    a:focus, button:focus, input:focus{outline:3px solid rgba(14,165,255,0.18);outline-offset:2px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>NV</div>
+        <div>
+          <h1>NeoVision</h1>
+          <div style="font-size:12px;color:var(--muted)">Televisores inteligentes • Garantía • Envíos a todo México</div>
+        </div>
+      </div>
+      <nav aria-label="Navegación principal">
+        <a href="#">Televisores</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Servicios</a>
+        <a href="#">Soporte</a>
+        <a class="cta" href="#">Comprar ahora</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Encuentra tu próxima pantalla — 4K, OLED y QLED</h2>
+        <p>Modelos seleccionados, financiamiento disponible y envío rápido. Compara especificaciones y elige el tamaño perfecto para tu sala.</p>
+
+        <div class="hero-actions">
+          <div class="search" role="search" aria-label="Buscar televisores">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden>
+              <path d="M21 21l-4.35-4.35" stroke="#9fb7cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="11" cy="11" r="6" stroke="#9fb7cf" stroke-width="1.6"></circle>
+            </svg>
+            <input placeholder="Buscar por modelo, tamaño o característica" aria-label="Buscar" />
+            <button class="btn" onclick="searchDemo()">Buscar</button>
+          </div>
+          <div class="filters">
+            <div class="chip">OLED</div>
+            <div class="chip">QLED</div>
+            <div class="chip">4K</div>
+            <div class="chip">Smart TV</div>
+          </div>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:13px">Envío gratuito en compras mayores a $15,000 • 30 días de prueba • Pago a meses sin intereses</div>
+      </div>
+
+      <aside class="promo" aria-labelledby="promo-title">
+        <h3 id="promo-title">Promoción del mes</h3>
+        <p><strong>QLED Ultra 65" — $22,990</strong></p>
+        <p style="color:var(--muted);font-size:14px">Pantalla 4K, HDR10+, guía inteligente y garantía extendida.</p>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn" href="#">Ver oferta</a>
+          <a style="background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--muted)" href="#">Comparar</a>
+        </div>
+      </aside>
+    </section>
+
+    <main>
+      <h3 style="margin-bottom:8px">Nuestros modelos estrella NeoVision</h3>
+      <div class="products" id="product-grid">
+
+        <!-- Card 1 -->
+        <article class="card" data-name="Teles X1000" data-price="25990">
+          <img src="oled.jpg" alt="Teles X1000 OLED 55 pulgadas"/>
+          <h4>Teles X1000 — OLED 55"</h4>
+          <div style="color:var(--muted);font-size:13px">Procesador A+ • Dolby Vision • 3 HDMI 2.1</div>
+          <div class="price-row" style="margin-top:10px">
+            <div>
+              <div class="price">$25,990</div>
+              <div class="old">$29,990</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <a class="btn" href="#" onclick="openProduct(event,this)">Ver</a>
+              <a style="text-align:center;background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:10px;color:var(--muted);text-decoration:none" href="#">Agregar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card" data-name="QLED Ultra" data-price="22990">
+          <img src="images.jpg" alt="QLED Ultra 65 pulgadas"/>
+          <h4>QLED Ultra — 65"</h4>
+          <div style="color:var(--muted);font-size:13px">Quantum HDR • Modo juego • Smart guide</div>
+          <div class="price-row" style="margin-top:10px">
+            <div>
+              <div class="price">$22,990</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <a class="btn" href="#" onclick="openProduct(event,this)">Ver</a>
+              <a style="text-align:center;background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:10px;color:var(--muted);text-decoration:none" href="#">Agregar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card" data-name="Smart Series Z" data-price="13990">
+          <img src="smart.png" alt="Smart Series Z 43 pulgadas"/>
+          <h4>Smart Series Z — 43"</h4>
+          <div style="color:var(--muted);font-size:13px">Full HD • Chromecast integrado • 2 años garantía</div>
+          <div class="price-row" style="margin-top:10px">
+            <div>
+              <div class="price">$13,990</div>
+              <div class="old">$15,490</div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <a class="btn" href="#" onclick="openProduct(event,this)">Ver</a>
+              <a style="text-align:center;background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:10px;color:var(--muted);text-decoration:none" href="#">Agregar</a>
+            </div>
+          </div>
+        </article>
+
+        
+
+        
+
+      </div>
+
+      <!-- Simple modal for product quick view -->
+      <div id="modal" role="dialog" aria-modal="true" style="display:none;position:fixed;inset:0;background:rgba(2,6,23,0.6);align-items:center;justify-content:center;padding:20px">
+        <div style="max-width:900px;width:100%;background:var(--card);padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.03);position:relative">
+          <button aria-label="Cerrar" onclick="closeModal()" style="position:absolute;right:12px;top:12px;background:transparent;border:0;color:var(--muted);font-size:18px">✕</button>
+          <div id="modal-content"></div>
+        </div>
+      </div>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <div>
+          <strong>NeoVision</strong> — © <span id="year"></span> Todos los derechos reservados.
+        </div>
+        <div style="color:var(--muted);font-size:13px">Soporte: soporte@neovision.mx • Tel: 55-1234-5678</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function openProduct(e, el){
+      e.preventDefault();
+      const card = el.closest('.card');
+      const name = card.dataset.name;
+      const price = parseInt(card.dataset.price,10);
+      const img = card.querySelector('img').src;
+      const content = `\n        <div style=\"display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center\">\n          <div><img src=\"${img}\" alt=\"${name}\" style=\"width:100%;height:280px;object-fit:cover;border-radius:8px\"></div>\n          <div>\n            <h2 style=\"margin:0 0 8px\">${name}</h2>\n            <p style=\"color:var(--muted)\">Descripción breve del producto, especificaciones técnicas y beneficios.</p>\n            <p style=\"font-weight:700;font-size:20px;margin:12px 0\">$${price.toLocaleString('es-MX')}</p>\n            <div style=\"display:flex;gap:8px\">\n              <a class=\"btn\" href=\"#\">Comprar</a>\n              <a style=\"background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:10px;color:var(--muted);text-decoration:none\" href=\"#\">Agregar al carrito</a>\n            </div>\n          </div>\n        </div>\n      `;
+      document.getElementById('modal-content').innerHTML = content;
+      document.getElementById('modal').style.display = 'flex';
+    }
+    function closeModal(){document.getElementById('modal').style.display = 'none'}
+    function searchDemo(){alert('Función de búsqueda demo — implementa la integración con tu back-end para resultados reales.')}
+
+    // Simple: lazy load images
+    document.addEventListener('DOMContentLoaded',()=>{
+      const imgs = document.querySelectorAll('img');
+      imgs.forEach(i=>{i.loading='lazy'});
+    });
+  </script>
+</body>
+</html>
